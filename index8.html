@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style8.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="currency-converter">
+        <h2 style="margin-left:20px;"><b>CURRENCY CONVERTER</b></h2>
+        <br>
+        <form>
+            <div><h3><b>Enter amount</b></h3></div>
+            <input style="border-radius:5px; height:30px; width:350px; font-size:20px;" value="1">
+            <br><br>
+            <div class="box" style="display:flex; justify-content:space-between;">
+                <div class="from">
+                  <h3>From</h3>
+                  <div class="select-container border">
+                    <img id="img1" src="https://flagsapi.com/US/flat/64.png" >
+                    
+                    <select id="from">
+                        
+                    </select>
+                  </div>
+
+                </div>
+                <i class="fa-solid fa-arrow-right-arrow-left" style="margin-top:70px;"></i>
+                <div class="to">
+                  <h3>To</h3>
+                  <div class="select-container border">
+                    <img id="img2" src="https://flagsapi.com/IN/flat/64.png">
+                    <select id="to">
+                        
+                    </select>
+                  </div>
+
+                </div>
+            </div>
+            <div style="margin-top:50px;"><h3 id="write"><b></b></h3></div>
+            <br>
+            <button style="background-color:#af4d98; color:white; width:350px; border-radius:10px; height:40px; font-size:15px; cursor:pointer;">Get Exchange Rate</button>
+            
+          </form>
+    </div>
+    
+
+    <script type="module" src="eight.js">
+    </script>
+    <script src="countries.js">
+    </script>
+</body>
+</html>
